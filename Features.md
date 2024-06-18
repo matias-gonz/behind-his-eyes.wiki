@@ -4,6 +4,8 @@ Player makes "sound" based on animation values like velocity and Jumping. This i
 ### Director Script
 Trigger voice lines at a suitable moment. Manages enemies to direct them to better correspond to the player with information the enemies don't have (for example make them turn around in certain circumstances etc.
 
+### Stealth Attack
+Player has an option for stealth take down of an enemy, when sneaking up unnoticed. But the enemy always survives the attack and shoots the player instead.
 ### Secret Rifle (extra)
 Player sees a Rifle behind a metal door.
 (Says to himself "I need a Key.")
