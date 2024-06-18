@@ -3,11 +3,12 @@
 The game consists of three parts: Tutorial, Level, Epilogue.
 The tutorial also serves as a prologue to the story.
 
-###Historical Setting
+### Historical Setting
 The Game takes place on the day of the Dachauer Aufstand(Dachau uprising), where there was an attempt to liberate the city was made.
 SS troops moved in the city and while most of the people involved in the uprising fleed, 6 where captured at executed.
 [Last days of KZ Dachau](https://www.br.de/nachricht/inhalt/kriegsende-1945-befreiung-konzentrationslager-dachau-100.html)
 [Dachauer Aufstand on Wiki](https://de.wikipedia.org/wiki/Dachauer_Aufstand)
+
 The game takes place immediately after these Executions in which the main character did participate, which will be first be unbeknownst to the player and only be revealed in retrospect at the end of the game.
 The game takes place in the urban area in the city center of Dachau surronding the City Hall (Dachauer Rathaus).
 The SS troops that are present just brought down a revolt and are in a state of controlling the area and using existing defensive structures.
