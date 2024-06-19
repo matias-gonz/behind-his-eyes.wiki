@@ -1,11 +1,12 @@
-Jens Hartmann: Animations
-Roman: Level design
-Matias: Enemy AI
-Claudia: Assets, Sound
 
-Playtesters:
+Roman: Level design  
+Matias: Enemy AI  
+Claudia: Assets, Sound  
+Jens Hartmann: Animations  
 
-Assets:
+Playtesters:  
+
+Assets:  
 "WWII German Helmet, Gasmask and Canister" (https://skfb.ly/JRL6) by Szabolcs Csizmadia is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
 "M35 Stahlhelm german helmet" (https://skfb.ly/oEJu8) by Cyril Demetrius is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
