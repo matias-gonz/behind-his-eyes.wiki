@@ -25,7 +25,7 @@ That the player will be shoot on sight could be communicated to the player via a
 
 The player finds the way through the mostly destroyed city while he averts the guards in order to stay a live. At the end he enters a save building.
 
-### Epilogue 
+### [Epilogue](https://github.com/matias-gonz/behind-his-eyes/wiki/Epilogue-Cut-Scene) 
 A flashback reveals the player actually shot at resistance fighter in the epilogue, thereby executing him. 
 This could be Triggered by being found by SS soldiers or members of the resistance, as they confront him about what he has done. A possible conclusion could be the main character getting executed himself after the reveal.
 
