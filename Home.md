@@ -1,4 +1,5 @@
-Welcome to the behind-his-eyes wiki!
+Welcome to the behind-his-eyes wiki!  
+
 Important Pages:  
 [Story](https://github.com/matias-gonz/behind-his-eyes/wiki/Story)  
 [Controls](https://github.com/matias-gonz/behind-his-eyes/wiki/Controls)  
