@@ -14,7 +14,7 @@ The game takes place in the urban area in the city center of Dachau surronding t
 The SS troops that are present just brought down a revolt and are in a state of controlling the area and using existing defensive structures.
 
 
-### Tutorial
+### [Tutorial](https://github.com/matias-gonz/behind-his-eyes/wiki/Tutorial)
 The player is in a simple environment, tries going over and under obstacles. Finally the player picks up a Rifle and is instructed to shot at row of four practice Targets (which are actually the prisoners of the revolt about to be executed). Shooting it will end the tutorial as completed. If the player hesitates for a while the instruction voice gets more demanding. If the player still decides to nothing the tutorial ends and the game starts.
 
 ### Level
