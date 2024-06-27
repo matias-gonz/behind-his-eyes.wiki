@@ -13,3 +13,5 @@ Assets:
 
 
 "Stahlhelm M40 (1940) Wehrmacht" (https://skfb.ly/owNzM) by Armored Wave is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+"Kar-98 weapon" (https://skfb.ly/6WMOR) by o0ozexo0o is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
