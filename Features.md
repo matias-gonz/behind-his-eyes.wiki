@@ -1,3 +1,7 @@
+### Getting Spotted
+When enemy spots the player successfully, the camera turns towards the enemy so the player gets a feedback how he got spotted and why he loses.
+The enemy raises his weapon and the player goes game over.
+
 ### Cone of sound
 Player makes "sound" based on animation values like velocity and Jumping. This is actually a radius which gets bigger or smaller. Enemies in this radius will turn to look in the players direction(the source of the sound) and then start going towards the nearest waypoint close to the player.
 
