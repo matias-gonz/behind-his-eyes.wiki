@@ -3,6 +3,6 @@
 > > Wie alle habe ich meine pflicht erfuellt   
 
 Ich gehe durch die Trainingshindernisse   
-> > Kommandant 
+> > Kommandant   
 > > Nun kommen wir zum schießen!
 
