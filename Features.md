@@ -5,6 +5,10 @@ The enemy raises his weapon and the player goes game over.
 ### Director Script
 Trigger voice lines at a suitable moment. Manages enemies to direct them to better correspond to the player with information the enemies don't have (for example make them turn around in certain circumstances etc.
 
+### Detection   
+Automatic Detection if player is to close
+Detection gets easier when player is standing and harder when player is on ground.
+
 ### Cone of sound
 Player makes "sound" based on animation values like velocity and Jumping. This is actually a radius which gets bigger or smaller. Enemies in this radius will turn to look in the players direction(the source of the sound) and (if possible) then start going towards the nearest waypoint close to the player.
 
