@@ -4,7 +4,7 @@ Matias: Enemy AI
 Claudia: Assets, Sound  
 Jens Hartmann: Animations  
 
-Playtesters:  
+Playtesters: Tiffani, Alex
 
 Assets:  
 "WWII German Helmet, Gasmask and Canister" (https://skfb.ly/JRL6) by Szabolcs Csizmadia is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
@@ -15,3 +15,5 @@ Assets:
 "Stahlhelm M40 (1940) Wehrmacht" (https://skfb.ly/owNzM) by Armored Wave is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
 "Kar-98 weapon" (https://skfb.ly/6WMOR) by o0ozexo0o is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+"Cigarette" (https://skfb.ly/6TDZV) by Soroush Shokouhi is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
