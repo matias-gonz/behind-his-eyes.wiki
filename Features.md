@@ -1,3 +1,9 @@
+### 
+Enemy behaviour
+Enemies take a short amount of time before they spot you.
+If they dont fully spot you they will investigate your position instead.
+If enemies spot you but do not hit you with their shot, they will run to your position to fight you.
+
 ### Getting Spotted
 When enemy spots the player successfully, the camera turns towards the enemy so the player gets a feedback how he got spotted and why he loses.
 The enemy raises his weapon and the player goes game over.
