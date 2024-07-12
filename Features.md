@@ -1,5 +1,4 @@
-### 
-Enemy behaviour
+### Enemy behaviour    
 Enemies take a short amount of time before they spot you.
 If they dont fully spot you they will investigate your position instead.
 If enemies spot you but do not hit you with their shot, they will run to your position to fight you.
