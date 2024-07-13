@@ -25,3 +25,5 @@ Vehicles:
 
 Obstacles:
 "Sandbags - Defense line" (https://skfb.ly/opKFn) by Evan is licensed under Creative Commons Attribution-ShareAlike (http://creativecommons.org/licenses/by-sa/4.0/).
+
+"Volkssturmmann (low poly)" (https://skfb.ly/oAJKY) by Götz von Berlichingen is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
