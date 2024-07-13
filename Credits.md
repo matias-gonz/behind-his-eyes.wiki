@@ -32,6 +32,8 @@ Playtesters: Tiffani, Alex
 
 "Panzerkampfwagen V Panther" (https://skfb.ly/6UQzD) by brow.wes is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
+"mercedes benz 170s (Free Model )" (https://skfb.ly/6RGPJ) by javadbayat is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
 ### Obstacles:
 "Hand Truck - 6MB" (https://skfb.ly/oUPtZ) by Mehdi Shahsavan is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
