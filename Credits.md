@@ -51,6 +51,8 @@ Playtesters: Tiffani, Alex
 
 "PUBG DEATH CRATE" (https://skfb.ly/oEVZJ) by Youssef.Loukili is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
+"1800s Wooden Oak Barrels" (https://skfb.ly/ousEV) by Mad_Lobster_Workshop is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
 ### Ambient:
 "Simple Wood Planks Debris Pack" (https://skfb.ly/ouITp) by Luka Feric is licensed under Creative Commons Attribution-NonCommercial (http://creativecommons.org/licenses/by-nc/4.0/).
 
