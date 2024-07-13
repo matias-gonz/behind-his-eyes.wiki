@@ -18,6 +18,8 @@ Assets:
 
 "Cigarette" (https://skfb.ly/6TDZV) by Soroush Shokouhi is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
+"Volkssturmmann (low poly)" (https://skfb.ly/oAJKY) by Götz von Berlichingen is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
 Vehicles:
 "Sd.Kfz. 222" (https://skfb.ly/oSJVw) by vmatthew is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
@@ -32,4 +34,5 @@ Vehicles:
 Obstacles:
 "Sandbags - Defense line" (https://skfb.ly/opKFn) by Evan is licensed under Creative Commons Attribution-ShareAlike (http://creativecommons.org/licenses/by-sa/4.0/).
 
-"Volkssturmmann (low poly)" (https://skfb.ly/oAJKY) by Götz von Berlichingen is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+Ambient:
+"Simple Wood Planks Debris Pack" (https://skfb.ly/ouITp) by Luka Feric is licensed under Creative Commons Attribution-NonCommercial (http://creativecommons.org/licenses/by-nc/4.0/).
