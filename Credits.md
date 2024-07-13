@@ -42,6 +42,8 @@ Obstacles:
 
 "Trash Metal - 6MB" (https://skfb.ly/oVGzy) by Mehdi Shahsavan is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
+"Weapon Crate" (https://skfb.ly/6TnxJ) by Not Good Enough is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
 Ambient:
 "Simple Wood Planks Debris Pack" (https://skfb.ly/ouITp) by Luka Feric is licensed under Creative Commons Attribution-NonCommercial (http://creativecommons.org/licenses/by-nc/4.0/).
 
