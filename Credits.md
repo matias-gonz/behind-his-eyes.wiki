@@ -19,3 +19,5 @@ Assets:
 "Cigarette" (https://skfb.ly/6TDZV) by Soroush Shokouhi is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
 "Sd.Kfz. 222" (https://skfb.ly/oSJVw) by vmatthew is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+"Sandbags - Defense line" (https://skfb.ly/opKFn) by Evan is licensed under Creative Commons Attribution-ShareAlike (http://creativecommons.org/licenses/by-sa/4.0/).
