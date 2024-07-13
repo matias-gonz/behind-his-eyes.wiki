@@ -10,19 +10,21 @@ If enemies spot you but do not hit you with their shot, they will run to your po
 Trigger voice lines at a suitable moment. Manages enemies to direct them to better correspond to the player with information the enemies don't have (for example make them turn around in certain circumstances etc.
 
 ### Detection  
-### ### Visual 
-Enemies give a indication when the player is in their view cone, but they don't see the player.
+## Visual 
+Enemies give a indication when the player is in their view cone, but they don't see the player.   
+
+When player is directly seen by the enemy there is a short window where they might still escape with some indicator again.
 
 When enemy spots the player successfully, the camera turns towards the enemy so the player gets a feedback how he got spotted and why he loses.
-The enemy raises his weapon and the player goes game over.
+
+Seeing the player  gets easier when player is standing and harder when player is on ground.
 
 
-Seing the player  gets easier when player is standing and harder when player is on ground.
 
-### Cone of sound
-Player makes "sound" based on animation values like velocity and Jumping. This is actually a radius which gets bigger or smaller. Enemies in this radius will turn to look in the players direction(the source of the sound) and (if possible) then start going towards the nearest waypoint close to the player.
+## Cone of sound
+Player makes "sound" based on animation values like velocity and Jumping. This is actually a radius which gets bigger or smaller. Enemies in this radius will turn to look in the players direction(the source of the sound) and (if possible) then start going towards the nearest way point close to the player.
 
-### Making Noise to lure Enemy (optional)
+## Making Noise to lure Enemy (optional)
 
 
 ### Stealth Attack (extra)
