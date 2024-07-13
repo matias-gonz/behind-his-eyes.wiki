@@ -18,6 +18,10 @@ Assets:
 
 "Cigarette" (https://skfb.ly/6TDZV) by Soroush Shokouhi is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
+Vehicles:
 "Sd.Kfz. 222" (https://skfb.ly/oSJVw) by vmatthew is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
+"Minenräumer (Vs.Kfz. 617)" (https://skfb.ly/6YwyQ) by morepolys is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+Obstacles:
 "Sandbags - Defense line" (https://skfb.ly/opKFn) by Evan is licensed under Creative Commons Attribution-ShareAlike (http://creativecommons.org/licenses/by-sa/4.0/).
