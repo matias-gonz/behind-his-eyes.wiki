@@ -36,6 +36,8 @@ Obstacles:
 
 "Hand Truck -6MB" (https://skfb.ly/oUPpR) by Mehdi Shahsavan is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
+"Pipe box metal - 7MB" (https://skfb.ly/oUyFU) by Mehdi Shahsavan is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
 "Sandbags - Defense line" (https://skfb.ly/opKFn) by Evan is licensed under Creative Commons Attribution-ShareAlike (http://creativecommons.org/licenses/by-sa/4.0/).
 
 "Trash Metal - 6MB" (https://skfb.ly/oVGzy) by Mehdi Shahsavan is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
