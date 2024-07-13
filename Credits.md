@@ -34,6 +34,8 @@ Vehicles:
 Obstacles:
 "Sandbags - Defense line" (https://skfb.ly/opKFn) by Evan is licensed under Creative Commons Attribution-ShareAlike (http://creativecommons.org/licenses/by-sa/4.0/).
 
+"Trash Metal - 6MB" (https://skfb.ly/oVGzy) by Mehdi Shahsavan is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
 Ambient:
 "Simple Wood Planks Debris Pack" (https://skfb.ly/ouITp) by Luka Feric is licensed under Creative Commons Attribution-NonCommercial (http://creativecommons.org/licenses/by-nc/4.0/).
 
