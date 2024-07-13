@@ -6,7 +6,7 @@ Jens Hartmann: Animations
 
 Playtesters: Tiffani, Alex
 
-Assets:  
+## Assets:  
 "WWII German Helmet, Gasmask and Canister" (https://skfb.ly/JRL6) by Szabolcs Csizmadia is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
 "M35 Stahlhelm german helmet" (https://skfb.ly/oEJu8) by Cyril Demetrius is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
@@ -20,7 +20,7 @@ Assets:
 
 "Volkssturmmann (low poly)" (https://skfb.ly/oAJKY) by Götz von Berlichingen is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
-Vehicles:
+### Vehicles:
 "Sd.Kfz. 222" (https://skfb.ly/oSJVw) by vmatthew is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
 "Minenräumer (Vs.Kfz. 617)" (https://skfb.ly/6YwyQ) by morepolys is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
@@ -31,7 +31,7 @@ Vehicles:
 
 "Panzerkampfwagen V Panther" (https://skfb.ly/6UQzD) by brow.wes is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
-Obstacles:
+### Obstacles:
 "Hand Truck - 6MB" (https://skfb.ly/oUPtZ) by Mehdi Shahsavan is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
 "Hand Truck -6MB" (https://skfb.ly/oUPpR) by Mehdi Shahsavan is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
@@ -46,7 +46,9 @@ Obstacles:
 
 "WW2 Wooden Crate" (https://skfb.ly/69IUE) by Louis is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
-Ambient:
+"Wooden box (low poly)" (https://skfb.ly/o8YC6) by sergeilihandristov is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+### Ambient:
 "Simple Wood Planks Debris Pack" (https://skfb.ly/ouITp) by Luka Feric is licensed under Creative Commons Attribution-NonCommercial (http://creativecommons.org/licenses/by-nc/4.0/).
 
 "Pipe metalic metal - 14MB" (https://skfb.ly/oTVGR) by Mehdi Shahsavan is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
