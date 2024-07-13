@@ -23,6 +23,12 @@ Vehicles:
 
 "Minenräumer (Vs.Kfz. 617)" (https://skfb.ly/6YwyQ) by morepolys is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
+"opel blitz" (https://skfb.ly/oJYGS) by mamont nikita is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+"opel blitz damaged" (https://skfb.ly/oJYG9) by mamont nikita is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+"Panzerkampfwagen V Panther" (https://skfb.ly/6UQzD) by brow.wes is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
 Obstacles:
 "Sandbags - Defense line" (https://skfb.ly/opKFn) by Evan is licensed under Creative Commons Attribution-ShareAlike (http://creativecommons.org/licenses/by-sa/4.0/).
 
