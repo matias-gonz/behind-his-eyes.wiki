@@ -17,3 +17,5 @@ Assets:
 "Kar-98 weapon" (https://skfb.ly/6WMOR) by o0ozexo0o is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
 "Cigarette" (https://skfb.ly/6TDZV) by Soroush Shokouhi is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+"Sd.Kfz. 222" (https://skfb.ly/oSJVw) by vmatthew is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
