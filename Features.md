@@ -3,16 +3,21 @@ Enemies take a short amount of time before they spot you.
 If they dont fully spot you they will investigate your position instead.
 If enemies spot you but do not hit you with their shot, they will run to your position to fight you.
 
-### Getting Spotted
-When enemy spots the player successfully, the camera turns towards the enemy so the player gets a feedback how he got spotted and why he loses.
-The enemy raises his weapon and the player goes game over.
+### Detection
+
 
 ### Director Script
 Trigger voice lines at a suitable moment. Manages enemies to direct them to better correspond to the player with information the enemies don't have (for example make them turn around in certain circumstances etc.
 
-### Detection   
-Automatic Detection if player is to close
-Detection gets easier when player is standing and harder when player is on ground.
+### Detection  
+### ### Visual 
+Enemies give a indication when the player is in their view cone, but they don't see the player.
+
+When enemy spots the player successfully, the camera turns towards the enemy so the player gets a feedback how he got spotted and why he loses.
+The enemy raises his weapon and the player goes game over.
+
+
+Seing the player  gets easier when player is standing and harder when player is on ground.
 
 ### Cone of sound
 Player makes "sound" based on animation values like velocity and Jumping. This is actually a radius which gets bigger or smaller. Enemies in this radius will turn to look in the players direction(the source of the sound) and (if possible) then start going towards the nearest waypoint close to the player.
