@@ -34,6 +34,8 @@ Playtesters: Tiffani, Alex
 
 "mercedes benz 170s (Free Model )" (https://skfb.ly/6RGPJ) by javadbayat is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
+"1942 Triumph 3HW" (https://skfb.ly/6vEvp) by Joe is licensed under Creative Commons Attribution-NonCommercial (http://creativecommons.org/licenses/by-nc/4.0/).
+
 ### Obstacles:
 "Hand Truck - 6MB" (https://skfb.ly/oUPtZ) by Mehdi Shahsavan is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
