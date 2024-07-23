@@ -25,6 +25,8 @@ Playtesters: Tiffani, Alex
 
 "old man in coat - human riged model" (https://skfb.ly/oJHZM) by Kasit Studio is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).   
 
+"IWI Male Character 02" (https://skfb.ly/oGtPM) by ilkay.ivrendi is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
 ### Vehicles:
 "Sd.Kfz. 222" (https://skfb.ly/oSJVw) by vmatthew is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
