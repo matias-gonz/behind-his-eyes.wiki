@@ -21,6 +21,8 @@ Playtesters: Tiffani, Alex
 
 "Volkssturmmann (low poly)" (https://skfb.ly/oAJKY) by Götz von Berlichingen is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
+"Man In Coat - Human Rigged Model" (https://skfb.ly/oAJQt) by Saitam is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).   
+
 ### Vehicles:
 "Sd.Kfz. 222" (https://skfb.ly/oSJVw) by vmatthew is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
