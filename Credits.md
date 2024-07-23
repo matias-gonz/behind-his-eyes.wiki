@@ -23,6 +23,8 @@ Playtesters: Tiffani, Alex
 
 "Man In Coat - Human Rigged Model" (https://skfb.ly/oAJQt) by Saitam is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).   
 
+"old man in coat - human riged model" (https://skfb.ly/oJHZM) by Kasit Studio is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).   
+
 ### Vehicles:
 "Sd.Kfz. 222" (https://skfb.ly/oSJVw) by vmatthew is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
