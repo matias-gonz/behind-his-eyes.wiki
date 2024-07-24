@@ -4,7 +4,7 @@ Matias: Enemy AI
 Claudia: Assets, Sound  
 Jens Hartmann: Animations  
 
-Playtesters: Tiffani, Alex
+Playtesters: Tiffani, Alex, Darius, Clara, Türker, Gleb, Tanja, Nas.
 
 ## Assets:  
 ### Characters:
