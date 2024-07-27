@@ -1,9 +1,13 @@
-
+## Minga Interactive
 Roman: Level design, Visual Design, Post-Processing
-Matias: Enemy AI  
-Claudia: Assets, Sound  
-Jens Hartmann: Animations  
 
+Matias: Enemy AI  
+
+Claudia: Assets, Sound  
+
+Jens Hartmann: Animations, Dialogues
+
+## Honorable Mentions
 Playtesters: Tiffani, Alex, Darius, Clara, Türker, Gleb, Tanja, Nas.
 
 ## Assets:  
