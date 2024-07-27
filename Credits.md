@@ -43,6 +43,40 @@ Playtesters: Tiffani, Alex, Darius, Clara, Türker, Gleb, Tanja, Nas.
 "1942 Triumph 3HW" (https://skfb.ly/6vEvp) by Joe is licensed under Creative Commons Attribution-NonCommercial (http://creativecommons.org/licenses/by-nc/4.0/).
 
 ### Obstacles:
+"Hedgehog Tank Trap and Barbed Wire Obstacles" (https://skfb.ly/6VZQP) by flewfatoo is licensed under Creative Commons Attribution-ShareAlike (http://creativecommons.org/licenses/by-sa/4.0/).
+
+"Concrete Obstacle" (https://skfb.ly/ooRzO) by AdamKozakGrafika is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+https://www.turbosquid.com/3d-models/wooden-boxes-low-poly-pbr-2034679
+
+"Wood Box Set" (https://skfb.ly/oLxzK) by Neslihan Çakmak is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+"Special_Collections_1" (https://skfb.ly/oO6SJ) by DanRyanPaul is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+"Wooden Boxes" (https://skfb.ly/oEB6T) by MaX3Dd is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+"Wooden box with bottles." (https://skfb.ly/oqGTy) by DZs is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+"Food Cans" (https://skfb.ly/oCIQn) by LiliumLetifer is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+"Old pitchman suitcase" (https://skfb.ly/oHP7R) by sergeilihandristov is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+"Gamblers hip flask" (https://skfb.ly/6XNF8) by KneeKnow is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+"Special_Collections_2" (https://skfb.ly/oO6Sw) by DanRyanPaul is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+"Special_Collections_3" (https://skfb.ly/oO6RS) by DanRyanPaul is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+"Shooting Target Set" (https://skfb.ly/o69nx) by HippoStance is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+"fence Protective fence metallic Avenue Farm" (https://skfb.ly/oQzGH) by Mehdi Shahsavan is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+"Iron Fence" (https://skfb.ly/o6XX9) by Thunder is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+"Free Wooden Scaffolding Set" (https://skfb.ly/oJDXW) by Just8 is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+"Privacy Fence Pack (with damaged sections)" (https://skfb.ly/oJ9Cx) by TampaJoey is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
 "Hand Truck - 6MB" (https://skfb.ly/oUPtZ) by Mehdi Shahsavan is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
 "Hand Truck -6MB" (https://skfb.ly/oUPpR) by Mehdi Shahsavan is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
@@ -68,9 +102,22 @@ Playtesters: Tiffani, Alex, Darius, Clara, Türker, Gleb, Tanja, Nas.
 
 "Pipe metalic metal - 14MB" (https://skfb.ly/oTVGR) by Mehdi Shahsavan is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
+### Buildings:
+Various Buildings by Lost Gecko (https://sketchfab.com/Lost_Gecko)
+
 ### Special Materials:
 https://ambientcg.com/view?id=Concrete031
 
 https://ambientcg.com/view?id=PavingStones116
 
 SkyBox: https://polyhaven.com/a/overcast_soil_puresky
+
+https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+
+https://polyhaven.com/a/brick_wall_006
+
+https://polyhaven.com/a/rocky_trail
+
+https://polyhaven.com/a/forest_ground_04
+
+https://polyhaven.com/a/gray_rocks
