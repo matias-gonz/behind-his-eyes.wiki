@@ -1,5 +1,5 @@
 
-Roman: Level design  
+Roman: Level design, Visual Design, Post-Processing
 Matias: Enemy AI  
 Claudia: Assets, Sound  
 Jens Hartmann: Animations  
