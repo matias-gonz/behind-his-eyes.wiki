@@ -93,8 +93,6 @@ https://www.turbosquid.com/3d-models/wooden-boxes-low-poly-pbr-2034679
 
 "Wooden box (low poly)" (https://skfb.ly/o8YC6) by sergeilihandristov is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
-"PUBG DEATH CRATE" (https://skfb.ly/oEVZJ) by Youssef.Loukili is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
-
 "1800s Wooden Oak Barrels" (https://skfb.ly/ousEV) by Mad_Lobster_Workshop is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
 ### Ambient:
