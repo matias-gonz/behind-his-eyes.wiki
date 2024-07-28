@@ -19,7 +19,7 @@ Playtesters: Tiffani, Alex, Darius, Clara, Türker, Gleb, Tanja, Nas.
 
 "Stahlhelm M40 (1940) Wehrmacht" (https://skfb.ly/owNzM) by Armored Wave is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
-"Kar-98 weapon" (https://skfb.ly/6WMOR) by o0ozexo0o is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
 
 "Cigarette" (https://skfb.ly/6TDZV) by Soroush Shokouhi is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
@@ -30,6 +30,17 @@ Playtesters: Tiffani, Alex, Darius, Clara, Türker, Gleb, Tanja, Nas.
 "old man in coat - human riged model" (https://skfb.ly/oJHZM) by Kasit Studio is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).   
 
 "IWI Male Character 02" (https://skfb.ly/oGtPM) by ilkay.ivrendi is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+### Weapons  
+"STG-44" (https://skfb.ly/69VPN) by Arbuzz747 is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+  
+"Mg 34" (https://skfb.ly/oKGqP) by buh is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
+"WW2 German Panzerfaust" (https://skfb.ly/6pv9D) by Tactical_Beard is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/). 
+  
+"MP40" (https://skfb.ly/oP7RM) by barking_dogo is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).   
+
+"Kar-98 weapon" (https://skfb.ly/6WMOR) by o0ozexo0o is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
 ### Vehicles:
 "Sd.Kfz. 222" (https://skfb.ly/oSJVw) by vmatthew is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
