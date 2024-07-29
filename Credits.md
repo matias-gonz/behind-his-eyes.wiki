@@ -115,6 +115,8 @@ https://www.turbosquid.com/3d-models/wooden-boxes-low-poly-pbr-2034679
 
 "Pipe metalic metal - 14MB" (https://skfb.ly/oTVGR) by Mehdi Shahsavan is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
 
+"Pipe box metal - 7MB" (https://skfb.ly/oUyFU) by Mehdi Shahsavan is licensed under Creative Commons Attribution (http://creativecommons.org/licenses/by/4.0/).
+
 ### Buildings:
 Various Buildings by Lost Gecko (https://sketchfab.com/Lost_Gecko)
 
