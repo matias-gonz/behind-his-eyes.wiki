@@ -140,18 +140,18 @@ Die Scream Sound https://www.aigei.com/s?type=sound&q=%E7%94%B7%E6%AD%BB%E4%BA%A
 Bullet Hit Sound https://www.aigei.com/s?type=sound&q=%E5%AD%90%E5%BC%B9%E5%87%BB%E4%B8%AD
 
 ### Special Materials:
-https://ambientcg.com/view?id=Concrete031
+Concrete Floor: https://ambientcg.com/view?id=Concrete031
 
-https://ambientcg.com/view?id=PavingStones116
+Paved Stone Floor: https://ambientcg.com/view?id=PavingStones116
 
-SkyBox: https://polyhaven.com/a/overcast_soil_puresky
+Cloudy SkyBox: https://polyhaven.com/a/overcast_soil_puresky
 
-https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+Clear SkyBox: https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
 
-https://polyhaven.com/a/brick_wall_006
+Brick Wall: https://polyhaven.com/a/brick_wall_006
 
-https://polyhaven.com/a/rocky_trail
+Dirt 1: https://polyhaven.com/a/rocky_trail
 
-https://polyhaven.com/a/forest_ground_04
+Dirt 2: https://polyhaven.com/a/forest_ground_04
 
-https://polyhaven.com/a/gray_rocks
+Debris: https://polyhaven.com/a/gray_rocks
