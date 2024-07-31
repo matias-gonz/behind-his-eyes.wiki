@@ -127,6 +127,12 @@ https://www.turbosquid.com/3d-models/wooden-boxes-low-poly-pbr-2034679
 Various Buildings by Lost Gecko (https://sketchfab.com/Lost_Gecko)
 
 ### Sounds:
+Step Sounds https://sc.chinaz.com/tag_yinxiao/zoulu_2.html
+Jump Sound https://www.aigei.com/s?type=sound&q=%E8%B7%B3%E8%B7%83
+Crawl Sound https://www.aigei.com/s?type=sound&q=%E7%88%AC
+Blood Sound https://www.aigei.com/s?type=sound&q=%E6%BA%85%E8%A1%80
+Die Scream Sound https://www.aigei.com/s?type=sound&q=%E7%94%B7%E6%AD%BB%E4%BA%A1%E5%80%92%E5%9C%B0
+Bullet Hit Sound https://www.aigei.com/s?type=sound&q=%E5%AD%90%E5%BC%B9%E5%87%BB%E4%B8%AD
 
 ### Special Materials:
 https://ambientcg.com/view?id=Concrete031
